@@ -1,7 +1,19 @@
 <html>
     <head>
+        <title>Privacy Policy - Crichub</title>
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-        <script></script>
+        <script>
+            $(document).ready(function(){
+                $("body").css("font-family","Arial");
+                $("header").css({"text-align":"center","background-color":"#00f"});
+                $("h1").eq(0).css({"color":"#fff","padding":"50px 0 0 0"});
+                $("p").eq(0).css({"color":"#ff0","padding":"0 0 40px 0"});
+                $("main").css("margin","0 20%");
+                $("h3").css("color","#00f");
+                $("footer").css({"border-top":"1px solid gray","margin":"90px 0 0 0","padding":"30px 0 20px 0","text-align":"center"});
+                $("footer").children("a").css("font-size","12px");
+            });
+        </script>
     </head>
     <body>
         <header>
@@ -38,6 +50,46 @@
             </ul>
             <h4>1.5 Push notification tokens</h4>
             <p>The Firebase Cloud Messaging (FCM) registration token assigned to your install — used to deliver match notifications and admin broadcasts. Not linked to your name.</p>
+            <h3>2. Why we collect it</h3>
+            <ul>
+            <li><b>Run the App.</b> Authenticate you, store your matches and teams, sync between devices, deliver notifications, render videos.</li>
+            <li><b>Improve the App.</b> Understand which features are used so we can prioritise improvements (Firebase Analytics).</li>
+            <li><b>Fix bugs.</b> Receive automatic crash reports (Firebase Crashlytics) so we can address issues quickly.</li>
+            <li><b>Show ads.</b> Display ads via Google AdMob so the App can stay free.</li>
+            </ul>
+            <h3>3. Third parties we share data with</h3>
+            <p>We use the following third-party services. Each handles your data according to its own privacy policy:</p>
+            <ul>
+            <li><b>Google Firebase</b> (Auth, Firestore, Analytics, Crashlytics, Cloud Messaging) — <u>Google Privacy Policy.</u></li>
+            <li><b>Google AdMob</b> (advertising, including Audience Network when enabled) — <u>Google Privacy Policy.</u></li>
+            <li><b>Supabase</b> (Postgres data mirror, currently optional) — <u>Supabase Privacy Policy.</u></li>
+            <li><b>Cloudinary</b> (video upload + delivery, only when you upload a clip) — <u>Cloudinary Privacy Policy.</u></li>                
+            </ul>
+            <p>We do not sell your personal data to anyone.</p>
+            <h3>4. Children</h3>
+            <p>CricHub is not directed at children under 13 (or the age of digital consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe we have, please contact us and we will delete it.</p>
+            <h3>5. Data retention</h3>
+            <p>Account data is kept for as long as your account is active. If you sign in as a <b>guest,</b> your account and all data is automatically deleted after 48 hours of inactivity. When you delete a match, team, or your account, the corresponding data is removed from our systems within 30 days.</p>
+            <h3>6. Your rights and choices</h3>
+            <ul>
+            <li><b>Access & export —</b> you can view all your data inside the App. Request a JSON export at <a>fxtx.online@gmail.com.</a></li>
+            <li><b>Delete your account —</b> open the App → Settings → Sign out, then email us to request account deletion. We will delete your profile, your teams, your matches, and your authentication record within 30 days.</li>
+            <li><b>Opt out of ad personalisation —</b> Android: Settings → Google → Ads → Reset advertising ID + opt out. iOS: Settings → Privacy → Tracking → toggle off for CricHub.</li>
+            <li><b>Opt out of analytics —</b> email us and we will exclude your account from analytics collection.</li>                
+            </ul>
+            <h3>7. Data security</h3>
+            <p>Data in transit is encrypted with HTTPS. Data at rest is stored on Google Cloud Platform infrastructure with industry-standard protections. While we take reasonable measures to protect your information, no system is completely secure — we cannot guarantee absolute security.</p>
+            <h3>8. International transfers</h3>
+            <p>Your data is processed on servers operated by Google, Supabase and Cloudinary which may be located outside your country of residence. By using the App you consent to this transfer.</p>
+            <h3>9. Changes to this policy</h3>
+            <p>We may update this policy. The "Last updated" date at the top reflects the most recent change. Material changes will be highlighted inside the App. Continued use of the App after a change means you accept the updated policy.</p>
+            <h3>10. Contact</h3>
+            <p>Questions, complaints, or data-deletion requests: <a>fxtx.online@gmail.com.</a> We typically reply within 3 business days.</p>
         </main>
+        <footer>
+            <a href="crichub.html">Home</a>
+            <span>.</span>
+            <a href="service.html">Terms of Service</a>
+        </footer>
     </body>
 </html>
